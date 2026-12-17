@@ -29,7 +29,7 @@ Sole developer on the platform, working directly with the CEO. Started as an int
 **Endzela**: a hub that lets AI coding agents (Claude Code, Codex) on different machines build one project together. Shared task board, file leases so agents don't overwrite each other, reviewed API contracts, and a live room where people can follow along and step in. TypeScript, Express, PostgreSQL and the Model Context Protocol. Built with one collaborator, code is private for now.
 &nbsp;&nbsp;**Live → [Endzela](https://hub-production-6e86.up.railway.app)**
 
-**[bizfinder.ie](https://github.com/LashaJaparidze15/bizfinder-ie)**: a national Irish business directory & analytics platform. Next.js SSR for SEO, an Expo mobile app, a Fastify API and Python scrapers, all on Supabase with PostGIS + pgvector and Stripe billing. Holds **46,000+ businesses across all 26 counties**, with semantic "similar business" search, first-party reviews and a business-owner claim flow.
+**[bizfinder.ie](https://github.com/LashaJaparidze15/bizfinder-ie)**: a national Irish business directory & analytics platform. Next.js SSR for SEO, an Expo mobile app, a Fastify API and Python scrapers, all on Supabase with PostGIS + pgvector and Stripe billing. Holds **46,000+ businesses across all 26 counties**, with semantic "similar business" search, first-party reviews and a business-owner claim flow. Built with one other developer.
 
 ### Earlier projects
 

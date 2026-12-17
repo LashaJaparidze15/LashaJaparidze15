@@ -5,6 +5,7 @@ Final-year Software Development student at **SETU Carlow** (BSc Hons, graduating
 **Open to graduate software developer roles for 2027, including remote.**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lasha-japaridze-651144252/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0F6B5C?style=flat&logo=githubpages&logoColor=white)](https://lashajaparidze15.github.io/portfolio/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:lashajapara68@gmail.com)
 
 ---
